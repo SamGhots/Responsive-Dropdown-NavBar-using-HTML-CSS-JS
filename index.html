@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsive Dropdown NavBar</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <nav>
+      <div class="container">
+        <div class="nav-logo">
+          <a href="#"><img src="img/SHOP.CO.svg" alt="" /></a>
+        </div>
+        <i class="fa-solid fa-bars open-menu "></i>
+        <div class="nav-overlay">
+          
+        </div>
+        <div div class="nav-links-continer">
+          <i class="fa-solid fa-xmark close-menu"></i>
+          <ul class="nav-links">
+            <li class="nav-link-item dropdown-menu-branch">
+              <a href="" data-toggle="dropdown-menu">Blogs <i class="fa-solid fa-chevron-down"></i></a>
+              <ul class="dropdown-menu">
+                <li class="dropdown-menu-item">
+                  <a href="#">Blog sub Menu 1</a>
+                </li>
+                <li class="dropdown-menu-item">
+                  <a href="#">Blog sub Menu 2</a>
+                </li>
+                <li class="dropdown-menu-item">
+                  <a href="#">Blog sub Menu 3</a>
+                </li>
+                <li class="dropdown-menu-item">
+                  <a href="#">Blog sub Menu 4</a>
+                </li>
+              </ul>
+            </li>
+            <li class="nav-link-item"><a href="">Projects</a></li>
+            <li class="nav-link-item dropdown-menu-branch">
+              <a href=""  data-toggle="dropdown-menu">About Us <i class="fa-solid fa-chevron-down"></i> </a>
+              <ul class="dropdown-menu">
+                <li class="dropdown-menu-item">
+                  <a href="#">Blog sub Menu 1</a>
+                </li>
+                <li class="dropdown-menu-item">
+                  <a href="#">Blog sub Menu 2</a>
+                </li>
+                <li class="dropdown-menu-item">
+                  <a href="#">Blog sub Menu 3</a>
+                </li>
+                <li class="dropdown-menu-item">
+                  <a href="#">Blog sub Menu 4</a>
+                </li>
+              </ul>
+            </li>
+            <li class="nav-link-item"><a href="">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header>
+      <div class="container">
+        <div class="hero-content">
+          <h1>FIND CLOTHES THAT MATCHES YOUR STYLE</h1>
+          <p>Browse our latest collection of clothes...</p>
+          <button>Subscribe</button>
+        </div>
+        <div class="hero-image">
+          <img src="img/Untitled-2.png" alt="" />
+        </div>
+      </div>
+    </header>
+  <script src="app.js"></script>
+  </body>
+</html>
